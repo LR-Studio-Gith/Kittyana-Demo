@@ -160,7 +160,7 @@
               -2147483648,-508,1,-211,-2147483648,-508,1,-211,-2147483648,-508,1,-211,-2147483648,-508,1,-211,-2147483648,
               -508,1,-211,-2147483648,-508,1,-211,-2147483648,-508,1,-211,-2147483648,-508,1,-211,-2147483648,-508,
               1,-211,-2147483648,-508,1,-211,-2147483648,-508,1,-98,-2147483648,
-            ],"TileDataFormat":1,},"tilesetId":{"name":"tile_collision","path":"tilesets/tile_collision/tile_collision.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
+            ],"TileDataFormat":1,},"tilesetId":{"name":"tile_collision","path":"tilesets/tile_collision/tile_collision.yy",},"userdefinedDepth":false,"visible":false,"x":0,"y":0,},
         {"$GMRTileLayer":"","%Name":"Level_Tilemap","depth":600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Level_Tilemap","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":282,"SerialiseWidth":719,"TileCompressedData":[
               -141793,-2147483648,-569,1,-113,-2147483648,-606,3,-113,-2147483648,-606,3,-113,-2147483648,-606,3,-113,
               -2147483648,-606,3,-113,-2147483648,-606,3,-113,-2147483648,-606,3,-113,-2147483648,-606,3,-113,-2147483648,
