@@ -6,7 +6,7 @@
   "name":"__InputRegisterGamepadConnected",
   "parent":{
     "name":"Callbacks",
-    "path":"folders/Imports/Input 10/Input/(System)/Callbacks.yy",
+    "path":"folders/Imports/Input 10.5/Input/(System)/Callbacks.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

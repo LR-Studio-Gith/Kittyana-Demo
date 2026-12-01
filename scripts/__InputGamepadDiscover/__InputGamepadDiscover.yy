@@ -6,7 +6,7 @@
   "name":"__InputGamepadDiscover",
   "parent":{
     "name":"Gamepads",
-    "path":"folders/Imports/Input 10/Input/(System)/Gamepads.yy",
+    "path":"folders/Imports/Input 10.5/Input/(System)/Gamepads.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

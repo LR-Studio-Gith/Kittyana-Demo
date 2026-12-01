@@ -6,7 +6,7 @@
   "name":"__InputCursorConstants",
   "parent":{
     "name":"Cursor",
-    "path":"folders/Imports/Input 10/Input Plug-Ins/Cursor.yy",
+    "path":"folders/Imports/Input 10.5/Input Plug-Ins/Cursor.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

@@ -45,9 +45,9 @@ function __InputConfigVerbs()
 	InputDefineVerb(INPUT_VERB.ATTACK_1, "attack_1", mb_left, gp_shoulderlb);
 	InputDefineVerb(INPUT_VERB.ATTACK_2, "attack_2", mb_right, gp_shoulderrb);
 	
-	InputDefineVerb(INPUT_VERB.HOOK, "hook", vk_shift, gp_face1);
+	InputDefineVerb(INPUT_VERB.HOOK, "hook", "Q", gp_face1);
 	
-	InputDefineVerb(INPUT_VERB.DASH, "dash", "Q", gp_shoulderl);
+	InputDefineVerb(INPUT_VERB.DASH, "dash", vk_shift, gp_shoulderl);
 	
 	InputDefineVerb(INPUT_VERB.JUMP, "jump", vk_space, gp_shoulderr); 
 	

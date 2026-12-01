@@ -6,7 +6,7 @@
   "name":"__InputColorSystem",
   "parent":{
     "name":"(System)",
-    "path":"folders/Imports/Input 10/Input Plug-Ins/Color/(System).yy",
+    "path":"folders/Imports/Input 10.5/Input Plug-Ins/Color/(System).yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

@@ -56,17 +56,17 @@ function __InputRegisterCollect()
             {
                 if (keyboard_check(vk_alt) && keyboard_check_pressed(vk_space))
                 {
-                    //Unstick Alt Space
-                    keyboard_key_release(vk_alt);
-                    keyboard_key_release(vk_space);
-                    keyboard_key_release(vk_lalt);
-                    keyboard_key_release(vk_ralt);
+                    if (not window_get_fullscreen())
+                    {
+                        //Windowed Alt-Space sticks every key pressed on release
+                        __InputClearAlllKeys();
+                    }
                 }
                 
                 if (keyboard_check(0xE6) && !keyboard_check_pressed(0xE6))
                 {
-                    //Unstick OEM key (Power button on Steam Deck)
-                    keyboard_key_release(0x0E6);
+                    //OEM key sticks on sleep (Power button on Steam Deck)
+                    keyboard_clear(0x0E6);
                 }
             }
             else if (INPUT_ON_WEB && INPUT_ON_APPLE)
@@ -74,14 +74,8 @@ function __InputRegisterCollect()
                 if (keyboard_check_released(vk_lmeta) || keyboard_check_released(vk_rmeta))
                 {
                     //Meta release sticks every key pressed during hold
-                    //This is "the nuclear option", but the problem is severe
-                    var _key = 0x008;
-                    var _len = 0x100 - _key;
-                    repeat(_len)
-                    {
-                        keyboard_key_release(_key);
-                        ++_key;
-                    }
+                    __InputClearAlllKeys();
+
                 }
             }
             else if (INPUT_ON_MACOS)
@@ -172,7 +166,7 @@ function __InputRegisterCollect()
                 var _gamepad = __gamepadArray[_i];
                 if (is_struct(_gamepad))
                 {
-                    _gamepad.__UpdatePrevValues();
+                    _gamepad.__UpdateActivity();
                 }
                 
                 ++_i;
@@ -246,7 +240,7 @@ function __InputUpdateGamepadPresence()
         {
             if (_connected)
             {
-                if (INPUT_ON_SWITCH && (_gamepad.__type != __InputGamepadIdentifySwitchType(_device, undefined, false)))
+                if (INPUT_ON_SWITCH_X && (_gamepad.__type != __InputGamepadIdentifySwitchType(_device, undefined, false)))
                 {
                     //When Switch L+R assignment is used to pair two gamepads we won't see a normal disconnection/reconnection
                     //Instead we have to check for changes via the gamepad description or Joy-Con left/right connected state
@@ -275,4 +269,15 @@ function __InputUpdateGamepadPresence()
         
         ++_device;
     }
+}
+
+function __InputClearAlllKeys()
+{
+  var _key = INPUT_KEYCODE_MIN;
+  var _len = 0x100 - _key;
+  repeat(_len)
+  {
+      keyboard_clear(_key);
+      ++_key;
+  }
 }

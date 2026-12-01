@@ -6,7 +6,7 @@
   "name":"__InputKeyboardConstants",
   "parent":{
     "name":"Input",
-    "path":"folders/Imports/Input 10/Input.yy",
+    "path":"folders/Imports/Input 10.5/Input.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

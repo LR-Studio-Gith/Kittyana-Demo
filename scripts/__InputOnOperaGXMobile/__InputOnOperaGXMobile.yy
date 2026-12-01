@@ -6,7 +6,7 @@
   "name":"__InputOnOperaGXMobile",
   "parent":{
     "name":"Initializing",
-    "path":"folders/Imports/Input 10/Input/(System)/Initializing.yy",
+    "path":"folders/Imports/Input 10.5/Input/(System)/Initializing.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

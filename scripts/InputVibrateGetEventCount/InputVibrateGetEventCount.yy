@@ -6,7 +6,7 @@
   "name":"InputVibrateGetEventCount",
   "parent":{
     "name":"Setup",
-    "path":"folders/Imports/Input 10/Input Plug-Ins/Vibration/Setup.yy",
+    "path":"folders/Imports/Input 10.5/Input Plug-Ins/Vibration/Setup.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

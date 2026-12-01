@@ -6,7 +6,7 @@
   "name":"InputPlayerUsingGamepad",
   "parent":{
     "name":"Player",
-    "path":"folders/Imports/Input 10/Input/Player.yy",
+    "path":"folders/Imports/Input 10.5/Input/Player.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

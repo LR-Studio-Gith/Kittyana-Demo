@@ -6,7 +6,7 @@
   "name":"InputOpposing",
   "parent":{
     "name":"Advanced",
-    "path":"folders/Imports/Input 10/Input/Checkers/Advanced.yy",
+    "path":"folders/Imports/Input 10.5/Input/Checkers/Advanced.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

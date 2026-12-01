@@ -6,7 +6,7 @@
   "name":"__InputClassPlayer",
   "parent":{
     "name":"Classes",
-    "path":"folders/Imports/Input 10/Input/(System)/Classes.yy",
+    "path":"folders/Imports/Input 10.5/Input/(System)/Classes.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

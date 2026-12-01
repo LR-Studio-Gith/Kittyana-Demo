@@ -6,7 +6,7 @@
   "name":"__InputVibrateConfig",
   "parent":{
     "name":"Vibration",
-    "path":"folders/Imports/Input 10/Input Plug-Ins/Vibration.yy",
+    "path":"folders/Imports/Input 10.5/Input Plug-Ins/Vibration.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

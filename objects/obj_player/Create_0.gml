@@ -6,6 +6,7 @@ enum ACTION_STATES { // States are based on if an action can't be done while doi
 	HOOKED,
 	CLIMBING,
 	SLIDING,
+	STUNNED,
 	FROZEN, // aka a do nothing state, used for talking mostly
 }
 state = ACTION_STATES.NONE 
@@ -17,11 +18,11 @@ BaseStats = {
 	jump_height: new Statistic(15),
 	jump_amount: new Statistic(2),
 	wall_jump_spd: new Statistic(2.5),
-	grav : new Statistic(0.45), // not a percentage this time haha
+	grav : new Statistic(0.65), // not a percentage this time haha
 	
-	dash_amount: new Statistic(1),
-	dash_cd: new Statistic(.50), //%
-	dash_dis: new Statistic(0.05), // actually changes how long a dash lasts
+	dash_amount: new Statistic(1),	// % 
+	dash_cd: new Statistic(.50),	// %
+	dash_dis: new Statistic(0.05),	// actually changes how long a dash lasts
 	
 	slide_dis: new Statistic(2),
 	grab_range: new Statistic(300),

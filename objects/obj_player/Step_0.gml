@@ -139,7 +139,10 @@ switch state {
 
 	    // --- GRAVITY ---
 		if (!on_ground) {
+			// Fast Fall
 			if InputPressed(INPUT_VERB.DOWN) {vsp += grv.GetValue()*15;}
+			
+			// Normal Fall
 			else {vsp += grv.GetValue();}
 		}
 		
